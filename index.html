@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tienda Belleza</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>✨ Beauty Shop ✨</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Productos</a></li>
+        <li><a href="#">Carrito</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Productos de Belleza</h2>
+    <div class="productos">
+      <div class="card">
+        <h3>Labial Rojo</h3>
+        <p>$25.000</p>
+        <button onclick="agregarCarrito('Labial Rojo')">Comprar</button>
+      </div>
+
+      <div class="card">
+        <h3>Crema Facial</h3>
+        <p>$40.000</p>
+        <button onclick="agregarCarrito('Crema Facial')">Comprar</button>
+      </div>
+
+      <div class="card">
+        <h3>Sombras 12 Colores</h3>
+        <p>$60.000</p>
+        <button onclick="agregarCarrito('Sombras 12 Colores')">Comprar</button>
+      </div>
+    </div>
+
+    <section id="carrito">
+      <h2>🛒 Carrito</h2>
+      <ul id="lista-carrito"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Beauty Shop - Todos los derechos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
